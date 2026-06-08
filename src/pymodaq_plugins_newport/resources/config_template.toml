@@ -1,3 +1,25 @@
 
 title = "this is the configuration file of the Newport plugin"
 
+# ── ESP300 Motion Controller ──────────────────────────────────────────────────
+# Defines the three axes of the ESP300.
+# - label : display name shown in PyMoDAQ (any string)
+# - units : physical unit for this axis ('mm' for linear stages, 'deg' for
+#            rotation stages, etc.)
+# The order of the [[ESP300.axes]] entries maps to the controller's axis 1, 2, 3
+# (i.e. pymeasure ESP300.x, .y, .phi respectively).
+# Edit this file (system-wide: /etc/.pymodaq/config/pymodaq.toml,
+#                  user override: ~/.pymodaq/config/pymodaq.toml)
+# to match your physical setup without modifying the plugin source.
+
+[[ESP300.axes]]
+label = "Axis1"
+units = "mm"
+
+[[ESP300.axes]]
+label = "Axis2"
+units = "mm"
+
+[[ESP300.axes]]
+label = "Axis3"
+units = "mm"
